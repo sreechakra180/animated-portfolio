@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soul Echo AI | O. Sree Chakra Reddy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="vfx.js" defer></script>
+    <script id="tailwind-config">
+        tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#6366F1", "background-dark": "#0A0A0A" }, fontFamily: { "display": ["Inter", "sans-serif"] } } } }
+    </script>
+</head>
+
+<body class="bg-background-dark font-display text-slate-100 scanline">
+    <div id="vfx-hyperspeed" class="fixed inset-0 pointer-events-none opacity-20 z-[-1]"></div>
+    <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-black text-primary">SREE</a>
+            <div class="flex items-center gap-10">
+                <a href="projects.html"
+                    class="text-sm font-medium hover:text-primary transition-colors text-slate-400">← Back to
+                    Projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-24 max-w-4xl mx-auto px-6">
+        <span
+            class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold uppercase rounded-full border border-primary/20 mb-6">AI
+            & Machine Learning</span>
+        <h1 class="text-5xl md:text-7xl font-black mb-6" data-vfx="shuffle">Soul Echo AI</h1>
+        <p class="text-xl text-slate-400 mb-12">Emotion-aware GenAI conversation app, part of a broad portfolio of Deep
+            Learning applications.</p>
+
+        <div
+            class="w-full h-64 rounded-2xl bg-gradient-to-tr from-slate-800 to-primary/20 mb-12 border border-white/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-6xl text-primary/50">psychology</span>
+        </div>
+
+        <div class="space-y-8 text-slate-400">
+            <p>Soul Echo AI utilizes advanced Natural Language Processing and LLMs to create socially and contextually
+                aware interactions. It predicts user sentiment and adjusts generative responses in real-time.</p>
+
+            <div class="grid grid-cols-2 gap-4 my-8">
+                <div data-vfx="electric" class="p-6 rounded-xl bg-white/5 border border-white/10">
+                    <h3 class="text-white font-bold mb-2">Deepfake Classifier</h3>
+                    <p class="text-sm font-light">Fake News/Deepfake classification using Transformers.</p>
+                </div>
+                <div data-vfx="electric" class="p-6 rounded-xl bg-white/5 border border-white/10">
+                    <h3 class="text-white font-bold mb-2">RL Drone Nav</h3>
+                    <p class="text-sm font-light">Reinforcement Learning navigation system.</p>
+                </div>
+            </div>
+
+            <p><strong>Other AI Highlights:</strong> Facial Expression Recognition CNN, AI-based Resume Screener, and
+                Document Summarizer pipelines.</p>
+        </div>
+    </main>
+</body>
+
+</html>

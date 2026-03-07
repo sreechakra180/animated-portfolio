@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>O. Sree Chakra Reddy | Founder & CEO</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.157.0/three.min.js"></script>
+    <script src="vfx.js" defer></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6366F1",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0A0A0A",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: #6366F1;
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+        }
+
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background: #6366F1;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #6366F1;
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display text-slate-100 selection:bg-primary selection:text-white">
+    <div class="relative min-h-screen flex flex-col">
+
+        <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                <a href="#" class="flex items-center gap-2">
+                    <span class="text-2xl font-black tracking-tighter text-primary">SREE</span>
+                </a>
+                <div class="hidden md:flex items-center gap-10">
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="projects.html">Projects</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">About</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="os.html">OS</a>
+                    <a class="px-5 py-2 rounded-full bg-primary text-white text-sm font-bold hover:opacity-90 transition-opacity"
+                        href="contact.html">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <main class="flex-grow pt-20">
+            <!-- Hero Section -->
+            <section
+                class="relative max-w-7xl mx-auto px-6 py-24 md:py-40 grid lg:grid-cols-2 gap-12 items-center overflow-hidden">
+                <!-- Advanced Background GridScan -->
+                <div id="hero-bg-grid" class="absolute inset-0 -z-10 opacity-60"></div>
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-5xl md:text-7xl font-black tracking-tight leading-none text-white">O. Sree
+                            Chakra Reddy</h1>
+                        <h2 class="text-2xl text-primary font-bold">Founder & CEO, Sree Connect</h2>
+                        <p class="text-lg text-slate-400 font-light max-w-md">
+                            Quad-Degree Engineer — AI/ML & Quantum Tech. Building an AI ecosystem delivering low-cost,
+                            accessible tools for business, agriculture and education.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="projects.html"
+                            class="px-8 py-4 bg-primary text-white rounded-lg font-bold flex items-center gap-2 hover:scale-[1.02] transition-transform">
+                            View 60+ Projects <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                        <a href="os.html"
+                            class="px-8 py-4 glass-card text-white rounded-lg font-bold hover:bg-white/10 transition-colors">
+                            Enter OS Dashboard
+                        </a>
+                    </div>
+                </div>
+                <div class="relative aspect-square hidden lg:block overflow-hidden rounded-full border border-primary/20 bg-background-dark/50"
+                    id="vfx-laserflow">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-tr from-primary/20 via-transparent to-primary/10 rounded-full blur-3xl opacity-50">
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div
+                            class="w-full h-full opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent">
+                        </div>
+                    </div>
+                    <!-- Decorative Floating Elements -->
+                    <div
+                        class="absolute top-1/4 right-1/4 w-32 h-32 glass-card rounded-2xl flex items-center justify-center rotate-12">
+                        <span class="material-symbols-outlined text-4xl text-primary">data_object</span>
+                    </div>
+                    <div
+                        class="absolute bottom-1/4 left-1/4 w-24 h-24 glass-card rounded-2xl flex items-center justify-center -rotate-12 border-primary/30">
+                        <span class="material-symbols-outlined text-3xl text-primary">science</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Grid -->
+            <section class="max-w-7xl mx-auto px-6 py-12" id="os">
+                <div class="glass-card rounded-2xl p-8 border-primary/20 bg-primary/5 cursor-pointer hover:bg-primary/10 transition-colors"
+                    onclick="window.location.href='os.html'">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-8">
+                        <div>
+                            <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Impact Metrics
+                            </h3>
+                            <h2 class="text-2xl font-bold">Execution Output <span
+                                    class="text-primary font-mono ml-2">-&gt;</span></h2>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="px-4 py-2 bg-background-dark/50 rounded-lg border border-white/5">
+                                <span class="text-[10px] text-slate-500 block uppercase font-bold">Focus</span>
+                                <span class="text-green-400 font-mono text-sm">AI/Quantum</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <!-- Personal Stats Card -->
+                        <div
+                            class="p-6 border border-primary/20 bg-primary/5 rounded-3xl backdrop-blur-sm relative overflow-hidden flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl font-bold text-primary mb-1">05+</span>
+                            <span class="text-xs text-slate-400 uppercase tracking-widest">Active Projects</span>
+                        </div>
+
+                        <!-- Bio Card -->
+                        <div
+                            class="col-span-2 p-8 border border-primary/20 bg-primary/5 rounded-3xl backdrop-blur-sm relative overflow-hidden">
+                            <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">person</span>
+                                The Vision
+                            </h2>
+                            <p class="text-slate-400 leading-relaxed text-sm">
+                                Building high-performance systems and intelligent interfaces. From quantitative trading
+                                engines
+                                to cloud-scale OS environments, I architect solutions that bridge the gap between
+                                complexity
+                                and usability.
+                            </p>
+                        </div>
+
+                        <!-- Projects Navigation -->
+                        <div class="col-span-3 grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <a href="projects.html"
+                                class="p-4 border border-primary/10 bg-primary/5 rounded-2xl hover:bg-primary/10 transition-all group flex flex-col items-center gap-2 cursor-target">
+                                <span
+                                    class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">folder</span>
+                                <span class="text-xs font-bold uppercase tracking-widest">Projects</span>
+                            </a>
+                            <a href="about.html"
+                                class="p-4 border border-primary/10 bg-primary/5 rounded-2xl hover:bg-primary/10 transition-all group flex flex-col items-center gap-2 cursor-target">
+                                <span
+                                    class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">psychology</span>
+                                <span class="text-xs font-bold uppercase tracking-widest">About</span>
+                            </a>
+                            <a href="sree-connect.html"
+                                class="p-4 border border-primary/10 bg-primary/5 rounded-2xl hover:bg-primary/10 transition-all group flex flex-col items-center gap-2 cursor-target">
+                                <span
+                                    class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">bolt</span>
+                                <span class="text-xs font-bold uppercase tracking-widest">Connect</span>
+                            </a>
+                            <a href="research-lab.html"
+                                class="p-4 border border-primary/10 bg-primary/5 rounded-2xl hover:bg-primary/10 transition-all group flex flex-col items-center gap-2 cursor-target">
+                                <span
+                                    class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">science</span>
+                                <span class="text-xs font-bold uppercase tracking-widest">Lab</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cinematic Timeline -->
+            <section class="max-w-7xl mx-auto px-6 py-32 relative overflow-hidden">
+                <div
+                    class="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent pointer-events-none">
+                </div>
+
+                <div class="text-center mb-24 relative">
+                    <h2 class="text-4xl md:text-6xl font-black tracking-tighter text-white mb-4">Cinematic Execution
+                        Timeline</h2>
+                    <div class="w-32 h-1 bg-primary mx-auto rounded-full blur-[1px]"></div>
+                </div>
+
+                <div class="relative min-h-[1200px]">
+                    <!-- Central Glowing Line Container -->
+                    <div id="vfx-cinematic-line"
+                        class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-24 z-0 opacity-80"></div>
+
+                    <div class="relative space-y-32">
+                        <!-- 2026: Minor in AI & ML -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%] order-2 md:order-1">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">2026</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">Minor in AI & ML</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Advanced studies and research in
+                                        Artificial Intelligence and Machine Learning algorithms.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark order-1 md:order-2 mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%] order-3"></div>
+                        </div>
+
+                        <!-- Dec 2025: Cardano Hackathon Finalist -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%]"></div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%]">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 right-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">Dec
+                                        2025</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">Cardano Hackathon Finalist</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Recognized as a top team in the
+                                        global Cardano blockchain development challenge.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- June 2025: IIT Madras Esports Champion -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%] order-2 md:order-1">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">June
+                                        2025</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">IIT Madras Esports Champion</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Led the iIIT RK Valley team to
+                                        victory in the prestigious inter-collegiate esports tournament.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark order-1 md:order-2 mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%] order-3"></div>
+                        </div>
+
+                        <!-- May 2025: IIT Madras Internal Hackathon Finalist -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%]"></div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%]">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 right-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">May
+                                        2025</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">IIT Madras Internal Hackathon
+                                        Finalist</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Secured a finalist position in the
+                                        highly competitive internal hackathon for innovative solutions.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2025: Minor in Quantum Technologies -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%] order-2 md:order-1">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">2025</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">Minor in Quantum Technologies</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Exploring quantum computing
+                                        principles, quantum cryptography, and their applications.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark order-1 md:order-2 mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%] order-3"></div>
+                        </div>
+
+                        <!-- 2025: B.S. Data Science -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%]"></div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%]">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 right-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">2025</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">B.S. Data Science</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Graduated with honors,
+                                        specializing in big data analytics and predictive modeling.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2023: Founder & CEO of Sree Connect -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%] order-2 md:order-1">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">2023</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">Founder & CEO of Sree Connect</h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Launched a successful tech startup
+                                        connecting professionals and resources in the ecosystem.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark order-1 md:order-2 mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%] order-3"></div>
+                        </div>
+
+                        <!-- 2021: Integrated B.Tech at IIIT RK Valley -->
+                        <div class="flex flex-col md:flex-row items-center justify-between group">
+                            <div class="w-full md:w-[42%]"></div>
+                            <div
+                                class="relative z-10 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_#7c3aed] ring-4 ring-background-dark mb-8 md:mb-0">
+                            </div>
+                            <div class="w-full md:w-[42%]">
+                                <div
+                                    class="glass-card p-8 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.2)] relative overflow-hidden">
+                                    <div
+                                        class="absolute top-0 right-0 w-1 h-full bg-gradient-to-b from-primary to-transparent opacity-50">
+                                    </div>
+                                    <span
+                                        class="inline-block px-4 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-4">2021</span>
+                                    <h4 class="text-2xl font-bold text-white mb-4">Integrated B.Tech at IIIT RK Valley
+                                    </h4>
+                                    <p class="text-slate-400 text-sm leading-relaxed">Commenced the prestigious
+                                        integrated engineering and technology program.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="border-t border-white/5 bg-background-dark/50 py-12 mt-20" id="contact">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex flex-col gap-2">
+                    <span class="text-xl font-black text-white">O. Sree Chakra Reddy</span>
+                    <span class="text-sm text-slate-500">© 2026 Building for the asymmetric future.</span>
+                </div>
+                <div class="flex gap-8">
+                    <a class="text-slate-400 hover:text-white transition-colors" href="https://github.com"
+                        target="_blank">GitHub</a>
+                    <a class="text-slate-400 hover:text-white transition-colors" href="https://linkedin.com"
+                        target="_blank">LinkedIn</a>
+                    <a class="text-slate-400 hover:text-white transition-colors" href="contact.html">Email</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

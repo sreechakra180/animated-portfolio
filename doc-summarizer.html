@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Summarizer | SREE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="vfx.js" defer></script>
+    <script id="tailwind-config">
+        tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#6366F1", "background-dark": "#0A0A0A" }, fontFamily: { "display": ["Inter", "sans-serif"] } } } }
+    </script>
+</head>
+<body class="bg-background-dark font-display text-slate-100 selection:bg-primary selection:text-white">
+    <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-black text-primary">SREE</a>
+            <div class="flex items-center gap-10">
+                <a href="projects.html" class="text-sm font-medium hover:text-primary transition-colors text-slate-400">← Back to Projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-24 max-w-4xl mx-auto px-6">
+        <span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold uppercase rounded-full border border-primary/20 mb-6">AI & ML</span>
+        <h1 class="text-5xl md:text-7xl font-black mb-6" data-vfx="shuffle">Document Summarizer</h1>
+        <p class="text-xl text-slate-400 mb-12">End-to-end document summarization pipeline.</p>
+
+        <div class="w-full h-64 rounded-2xl bg-gradient-to-tr from-slate-800 to-primary/20 mb-12 border border-white/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-6xl text-primary/50">auto_stories</span>
+        </div>
+
+        <div class="space-y-8 text-slate-400">
+            <p>This project is part of O. Sree Chakra Reddy's extensive technical portfolio, demonstrating high-performance execution and scalable architecture in the field of AI & ML.</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 my-8">
+                <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center"><span class="text-xs font-bold uppercase tracking-widest text-primary">HuggingFace</span></div>\n<div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center"><span class="text-xs font-bold uppercase tracking-widest text-primary">T5</span></div>\n<div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center"><span class="text-xs font-bold uppercase tracking-widest text-primary">Python</span></div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-white mb-4">Challenge & Solution</h3>
+            <p>Built with focus on performance and simplicity, solving complex problems in AI & ML through innovative technical approaches. This implementation serves as a benchmark for high-output engineering and efficient resource utilization.</p>
+        </div>
+    </main>
+</body>
+</html>

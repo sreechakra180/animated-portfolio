@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | SREE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="vfx.js" defer></script>
+    <script id="tailwind-config">
+        tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#6366F1", "background-light": "#f6f6f8", "background-dark": "#0A0A0A", "glass": "rgba(255, 255, 255, 0.03)", "glass-border": "rgba(255, 255, 255, 0.1)", }, fontFamily: { "display": ["Inter", "sans-serif"] } } } }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: #6366F1;
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary selection:text-white">
+    <div class="relative min-h-screen flex flex-col">
+        <!-- Navigation -->
+        <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-2">
+                    <span class="text-2xl font-black tracking-tighter text-primary">SREE</span>
+                </a>
+                <div class="hidden md:flex items-center gap-10">
+                    <a href="projects.html" class="text-sm font-medium text-primary transition-colors">Projects</a>
+                    <a href="research-lab.html"
+                        class="text-sm font-medium hover:text-primary transition-colors">Labs</a>
+                    <a href="os.html" class="text-sm font-medium hover:text-primary transition-colors">OS</a>
+                    <a href="contact.html"
+                        class="px-5 py-2 rounded-full bg-primary text-white text-sm font-bold hover:opacity-90 transition-opacity">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <main class="flex-grow pt-32 pb-24">
+            <section class="max-w-7xl mx-auto px-6">
+                <div class="mb-16">
+                    <h1 class="text-5xl md:text-7xl font-black mb-4">All Projects</h1>
+                    <p class="text-xl text-slate-400">Highlights from 60+ technical projects across AI, data, quantum,
+                        automation, and gaming-tech.</p>
+                </div>
+
+                <!-- Category: AI & Machine Learning -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-black mb-8 border-l-4 border-primary pl-4 text-white">AI & Machine Learning
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="soul-echo.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">psychology</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Soul Echo AI
+                            </h3>
+                            <p class="text-slate-400 text-xs font-light">Emotion-aware GenAI conversation app.</p>
+                        </a>
+                        <a href="deepfake-classifier.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">verified_user</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Deepfake
+                                Classifier</h3>
+                            <p class="text-slate-400 text-xs font-light">Fake News/Deepfake classification with
+                                Transformers.</p>
+                        </a>
+                        <a href="facial-expression.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">mood</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Facial
+                                Expression CNN</h3>
+                            <p class="text-slate-400 text-xs font-light">Real-time facial expression recognition.</p>
+                        </a>
+                        <a href="drone-nav.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">flight_takeoff</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">RL Drone Nav
+                            </h3>
+                            <p class="text-slate-400 text-xs font-light">RL navigation for autonomous drones.</p>
+                        </a>
+                        <a href="resume-screener.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">description</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">AI Resume
+                                Screener</h3>
+                            <p class="text-slate-400 text-xs font-light">Automated resume parsing and matching.</p>
+                        </a>
+                        <a href="doc-summarizer.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">auto_stories</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Document
+                                Summarizer</h3>
+                            <p class="text-slate-400 text-xs font-light">End-to-end summarization pipeline.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category: Data Science -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-black mb-8 border-l-4 border-primary pl-4 text-white">Data Science</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="churn-prediction.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">trending_down</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Churn
+                                Prediction</h3>
+                            <p class="text-slate-400 text-xs font-light">System with 92% accuracy for customer turnover.
+                            </p>
+                        </a>
+                        <a href="volatility-forecast.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">show_chart</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Volatility
+                                Forecasting</h3>
+                            <p class="text-slate-400 text-xs font-light">Tesla/GME stock price volatility predictions.
+                            </p>
+                        </a>
+                        <a href="spacex-analysis.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">rocket</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">SpaceX Data
+                                Lab</h3>
+                            <p class="text-slate-400 text-xs font-light">Analysis of launch success factors.</p>
+                        </a>
+                        <a href="retail-demand.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">shopping_cart</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Retail Demand
+                                Forecast</h3>
+                            <p class="text-slate-400 text-xs font-light">Inventory optimization via time-series
+                                forecasting.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category: Quantum Computing -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-black mb-8 border-l-4 border-primary pl-4 text-white">Quantum Computing
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="quantum-sim.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">science</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Quantum
+                                Simulator</h3>
+                            <p class="text-slate-400 text-xs font-light">High-speed quantum circuit simulation engine.
+                            </p>
+                        </a>
+                        <a href="quantum-crypto.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">enhanced_encryption</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Quantum Crypto
+                            </h3>
+                            <p class="text-slate-400 text-xs font-light">Post-quantum cryptographic security prototype.
+                            </p>
+                        </a>
+                        <a href="quantum-opt.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">pie_chart</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Portfolio
+                                Optimization</h3>
+                            <p class="text-slate-400 text-xs font-light">Hybrid Quantum–ML optimization trials.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category: Automation & Software Engineering -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-black mb-8 border-l-4 border-primary pl-4 text-white">Automation & Software Engineering</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="automation-os.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">settings_suggest</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Automation OS</h3>
+                            <p class="text-slate-400 text-xs font-light">500k+ automation lines in a cloud-native OS.</p>
+                        </a>
+                        <a href="ml-pipeline.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">hub</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">ML Pipeline Builder</h3>
+                            <p class="text-slate-400 text-xs font-light">Low-code interface for building ML training pipelines.</p>
+                        </a>
+                        <a href="serverless-etl.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">cloud_sync</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Serverless ETL</h3>
+                            <p class="text-slate-400 text-xs font-light">Data processing using AWS Lambda & Step Functions.</p>
+                        </a>
+                        <a href="task-scheduler.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">schedule</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Task Scheduler</h3>
+                            <p class="text-slate-400 text-xs font-light">Distributed high-availability task scheduling engine.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category: Web, Apps & Gaming Tech -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-black mb-8 border-l-4 border-primary pl-4 text-white">Web, Apps & Gaming Tech</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="sree-connect.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">bolt</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Sree Connect</h3>
+                            <p class="text-slate-400 text-xs font-light">AI tool suite delivering accessible business tools.</p>
+                        </a>
+                        <a href="agri-rental.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">agriculture</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Agri-Rental</h3>
+                            <p class="text-slate-400 text-xs font-light">Platform for farmers to rent agricultural equipment.</p>
+                        </a>
+                        <a href="combat-ai.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">sports_kabaddi</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">2D Combat AI</h3>
+                            <p class="text-slate-400 text-xs font-light">State-machine based AI for a 2D fighting game.</p>
+                        </a>
+                        <a href="esports-dash.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">videogame_asset</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Esports Analytics</h3>
+                            <p class="text-slate-400 text-xs font-light">Real-time match analytics for pro esports teams.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category: Research -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-black mb-8 border-l-4 border-primary pl-4 text-white">Research</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="ethical-ai.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">balance</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Ethical AI Lab</h3>
+                            <p class="text-slate-400 text-xs font-light">Study on the ethical implications of GenAI.</p>
+                        </a>
+                        <a href="qnn-vs-cnn.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">compare_arrows</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Quantum vs Classical</h3>
+                            <p class="text-slate-400 text-xs font-light">Comparing Quantum NNs against Classical architectures.</p>
+                        </a>
+                        <a href="fed-learning.html" class="glass-card p-6 rounded-2xl group block cursor-target">
+                            <span class="material-symbols-outlined text-primary mb-4">lock</span>
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Federated Privacy</h3>
+                            <p class="text-slate-400 text-xs font-light">Data privacy research in Federated Learning.</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- View More Projects -->
+                <div class="text-center py-10">
+                    <p class="text-slate-500 mb-6 italic">Full technical index (60+ assets) initialized across core categories.</p>
+                    <a href="os.html" class="inline-flex items-center gap-2 text-primary hover:underline font-bold cursor-target">
+                        View Real-time System Metrics in OS
+                        <span class="material-symbols-outlined">terminal</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="border-t border-white/5 bg-background-dark/50 py-12 mt-auto">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex flex-col gap-2">
+                    <span class="text-xl font-black text-white">SREE</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

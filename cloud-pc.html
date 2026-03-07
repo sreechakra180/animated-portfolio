@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automation OS | O. Sree Chakra Reddy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="vfx.js" defer></script>
+    <script id="tailwind-config">
+        tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#6366F1", "background-dark": "#0A0A0A" }, fontFamily: { "display": ["Inter", "sans-serif"] } } } }
+    </script>
+</head>
+
+<body class="bg-background-dark font-display text-slate-100">
+    <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-black text-primary">SREE</a>
+            <div class="flex items-center gap-10">
+                <a href="projects.html"
+                    class="text-sm font-medium hover:text-primary transition-colors text-slate-400">← Back to
+                    Projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-24 max-w-4xl mx-auto px-6">
+        <span
+            class="inline-block px-3 py-1 bg-slate-500/10 text-slate-400 text-xs font-bold uppercase rounded-full border border-white/10 mb-6">Automation
+            & Software Engineering</span>
+        <h1 class="text-5xl md:text-7xl font-black mb-6" data-vfx="shuffle">Automation OS</h1>
+        <p class="text-xl text-slate-400 mb-12">An expansive automation environment consisting of 500k+ automation
+            lines.</p>
+
+        <div
+            class="w-full h-64 rounded-2xl bg-gradient-to-b from-indigo-900/40 to-transparent mb-12 border border-white/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-6xl text-indigo-400/50">integration_instructions</span>
+        </div>
+
+        <div class="space-y-8 text-slate-400">
+            <p>The Automation OS was engineered to handle complex, multi-stage data pipelines and system operations
+                natively. It significantly reduces manual overhead for business orchestration.</p>
+
+            <h2 class="text-white text-2xl font-bold mt-12 mb-4">Core Focus Areas</h2>
+            <ul class="list-disc pl-6 space-y-2">
+                <li><strong class="text-primary block">Low-Code ML Pipeline Builder:</strong> Enabling rapid deployment
+                    of predictive models without dense boilerplate code.</li>
+                <li><strong class="text-primary block">Serverless ETL System:</strong> Efficient extract, transform,
+                    load operations at scale.</li>
+                <li><strong class="text-primary block">Data Science Apps:</strong> Including SpaceX Launch Data
+                    Analysis, Retail Demand Forecasting, and Churn Prediction Systems (92% accuracy).</li>
+            </ul>
+        </div>
+    </main>
+</body>
+
+</html>
