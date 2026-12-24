@@ -971,8 +971,8 @@ class CinematicLine {
         this.sparkles = [];
         this.lastTime = 0;
 
-        this.init();
         this.onResize();
+        this.init();
         window.addEventListener('resize', () => this.onResize());
         requestAnimationFrame((t) => this.animate(t));
     }
